@@ -1,0 +1,41 @@
+# Build output: python tools/build_all.py regenerates it (dist/ keeps the zip)
+build/
+release/
+skins/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+NUL
+nul
+
+# Compiled helpers
+*.exe
+*.pdb
+
+# Blender drafts
+tools/chassis/draft_*.png
+
+# Previews that are not shown anywhere
+docs/skin-preview/*Q-Link frames*.png
+
+backup*/
+_backup*/
+build*/
+dist/
+archive/
+*.log
+*.wav
+packs/
+tools/chassis/draft*.png
+docs/demo/
+docs/skin-preview/sdk/
+# Working notes (not part of the release)
+docs/DESIGN.md
+docs/HANDOFF.md
+docs/handbook-entry.md

@@ -1,0 +1,47 @@
+{
+  "name": "Fogz",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Fogz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "FOGZ",
+  "knobs": [
+    {
+      "parameter": 3,
+      "label": "Speed"
+    },
+    {
+      "parameter": 5,
+      "label": "Length"
+    },
+    {
+      "parameter": 1,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 2,
+      "label": "Mode"
+    },
+    {
+      "parameter": 4,
+      "label": "Start"
+    },
+    {
+      "parameter": 16,
+      "label": "Freeze"
+    }
+  ],
+  "file32": "VST/fogz-arm32.so",
+  "file64": "VST/fogz-arm64.so",
+  "description": "Get lost inside the last half minute. Everything you play is held in a 32-second memory: loop a stretch of it, walk it at any speed from four times backwards to four times forwards, stand perfectly still, and hear it as worn tape, as a cloud of grains or as a frozen spectrum pulled into a chord. CATCH grabs the last bar in time with the song. A BENT page breaks the memory.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
